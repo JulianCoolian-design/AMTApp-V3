@@ -16,12 +16,8 @@ from PIL import Image, ImageOps
 # 1. DATENBANK
 # ==========================================
 FLUGZEUGE = [
-    {"name": "Il-96-300", "preis": 110000000, "reichweite": 11500, "sitze": 300, "verbrauch": 4.42, "abnutzung": 2.4,
-     "kategorie": 6},
-    {"name": "A350-900ULR", "preis": 317400000, "reichweite": 18000, "sitze": 440, "verbrauch": 2.13, "abnutzung": 1.3,
-     "kategorie": 5},
-    {"name": "E195-E2", "preis": 60200000, "reichweite": 4815, "sitze": 146, "verbrauch": 2.46, "abnutzung": 1.4,
-     "kategorie": 4},
+    {"name": "A220-100", "preis": 61030000, "reichweite": 6390, "sitze": 135, "verbrauch": 2.85, "abnutzung": 1.5,
+     "kategorie": 2},
     {"name": "B777-300ER", "preis": 315000000, "reichweite": 14695, "sitze": 522, "verbrauch": 2.28, "abnutzung": 1.9,
      "kategorie": 8},
     {"name": "A380-800", "preis": 403000000, "reichweite": 15556, "sitze": 853, "verbrauch": 2.44, "abnutzung": 1.7,
@@ -31,6 +27,8 @@ FLUGZEUGE = [
     {"name": "B787-10", "preis": 257000000, "reichweite": 10067, "sitze": 440, "verbrauch": 2.07, "abnutzung": 1.4,
      "kategorie": 7},
     {"name": "B787-8", "preis": 206800000, "reichweite": 15196, "sitze": 381, "verbrauch": 2.23, "abnutzung": 1.6,
+     "kategorie": 8},
+    {"name": "B787-9", "preis": 249500000, "reichweite": 15556, "sitze": 420, "verbrauch": 2.12, "abnutzung": 1.5,
      "kategorie": 8},
     {"name": "B747-300", "preis": 272500000, "reichweite": 12400, "sitze": 608, "verbrauch": 2.43, "abnutzung": 2.6,
      "kategorie": 4},
